@@ -2,9 +2,9 @@
 
 <img src="assets/logo.png" width="120" />
 
-# AeFox
+# 炽天
 
-AeFox 的发布仓库：提供最新版 APK 下载与官方文档。
+炽天（Seraphim）的发布仓库：提供最新版 APK 下载与官方文档。
 
 </div>
 
